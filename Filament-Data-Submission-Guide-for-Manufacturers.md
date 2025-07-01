@@ -17,7 +17,7 @@ Below is a list of the data fields we require, along with descriptions and examp
 | --------------- | ------------------------------------------------------------------------------------- | ----------------------------------------- |
 | `brand`         | The name of your brand (see [our Brands page](https://3dfilamentprofiles.com/brands)) | "FilamentCo"                              |
 | `material`      | The material of the filament*                                                         | "PLA", "ABS", "PETG"                      |
-| `material_type` | The type of material (e.g., specialty or subcategory)*                                | "Silk", "CF",                             |
+| `material_type` | The type of material (e.g., specialty or subcategory)*                               | "Silk", "CF", "Basic"                            |
 | `color`         | The color of the filament                                                             | "Red", "Blue", "Magenta / Purple"         |
 | `rgb`           | The RGB color code for the filament                                                   | "#FF0000"                                 |
 | `image`         | A URL to an image of the filament                                                     | "https://example.com/images/filament.jpg" |
