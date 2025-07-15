@@ -2,7 +2,7 @@
 
 ### For Filament Manufacturers
 
-[Filament Data Submission Guide for Manufacturers](https://github.com/MarksMakerSpace/filament-profiles/wiki/Filament-Data-Submission-Guide-for-Manufacturers)
+[Filament Data Submission Guide for Manufacturers](https://github.com/MarksMakerSpace/filament-profiles/docs/Filament-Data-Submission-Guide-for-Manufacturers)
 
 
 ## Change Log Posts
